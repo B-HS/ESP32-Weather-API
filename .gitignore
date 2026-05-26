@@ -1,0 +1,56 @@
+# ===== PlatformIO =====
+.pio/
+.pioenvs/
+.piolibdeps/
+.clang_complete
+.gcc-flags.json
+lib/readme.txt
+
+# 자동 생성되는 컴파일 데이터베이스
+compile_commands.json
+
+# ===== Secrets / 환경 변수 =====
+.env
+.env.*
+!.env.example
+include/secrets.h
+
+# ===== 빌드 산출물 / 펌웨어 바이너리 =====
+*.bin
+*.elf
+*.hex
+*.map
+*.o
+*.a
+backup/
+
+# ===== IDE / 에디터 =====
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+
+# ===== OS =====
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ===== Python (tools/) =====
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+
+# ===== 로그 =====
+*.log
+logs/
